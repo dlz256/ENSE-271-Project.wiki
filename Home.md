@@ -19,8 +19,7 @@ The users do not want a format like the current PDF - Very little scrolling/litt
 Real time issues.
 # Project constraints
 * Resources
-* Since we are using Wordpress, we are limited by its functionality and pre-made (free version) designs. Also due to the limited knowledge of wordpress in the design stage 
-* The data provided to us will only be a template, leading to constraints in filtering options as we may not know exactly what filter options to include.
+* * Since we are using Wordpress, we are limited by its functionality and pre-made (free version) designs. Also due to the limited knowledge of wordpress in the design stage 
+* * The data provided to us will only be a template, leading to constraints in filtering options as we may not know exactly what filter options to include.
 * Client feedback
-* Revisions will need to be done which may take time away from other tasks. 
-ADD MORE
+**  Revisions will need to be done which may take time away from other tasks. 
